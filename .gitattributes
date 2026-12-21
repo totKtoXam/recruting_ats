@@ -1,2 +1,6 @@
 # Shell-скрипты всегда с LF, иначе bash не запустит их после checkout на Windows.
 *.sh text eol=lf
+
+# Фронтенд-шаблоны в web/*.html (наследие Google Apps Script с инлайн-скриптами, стилями и SVG)
+# исключены из статистики языков GitHub Linguist, чтобы основным языком определялся JavaScript.
+web/*.html linguist-detectable=false
